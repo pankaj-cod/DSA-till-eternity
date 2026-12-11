@@ -402,4 +402,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0912-sort-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1615-maximal-network-rank](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1615-maximal-network-rank) |
 <!---LeetCode Topics End-->
