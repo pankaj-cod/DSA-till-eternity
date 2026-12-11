@@ -7,10 +7,8 @@ class Solution:
         for u,v in roads:
             adj[u].append(v)
             adj[v].append(u)
-        for road in roads:
-            for nodes in road:
-                degree[nodes]+=1
-        
+            degree[u]+=1
+            degree[v]+=1
 
         ans = -float('inf')
         for i in range(len(degree)):
