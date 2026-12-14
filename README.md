@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0912-sort-an-array) |
+| [0997-find-the-town-judge](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0997-find-the-town-judge) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1672-richest-customer-wealth](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1672-richest-customer-wealth) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0491-non-decreasing-subsequences) |
 | [0560-subarray-sum-equals-k](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0560-subarray-sum-equals-k) |
 | [0692-top-k-frequent-words](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0692-top-k-frequent-words) |
+| [0997-find-the-town-judge](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0997-find-the-town-judge) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2404-most-frequent-even-element) |
@@ -420,5 +422,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0997-find-the-town-judge) |
 | [1615-maximal-network-rank](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1615-maximal-network-rank) |
 <!---LeetCode Topics End-->
