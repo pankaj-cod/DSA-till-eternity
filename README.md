@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0257-binary-tree-paths) |
 | [0463-island-perimeter](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0743-network-delay-time) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0695-max-area-of-island) |
+| [0743-network-delay-time](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0743-network-delay-time) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
@@ -426,6 +429,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0743-network-delay-time) |
 | [0997-find-the-town-judge](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0997-find-the-town-judge) |
 | [1615-maximal-network-rank](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1615-maximal-network-rank) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
