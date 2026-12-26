@@ -1,29 +1,21 @@
-class Solution(object):
-    def subarraySum(self, nums, k):
-        """
-        :type nums: List[int]
-        :type k: int
-        :rtype: int
-        """
-        # We can check all subarrays then count if the sum equals k
-        freq = {0:1} # freq of prefix sums 
-        # prefix[j]-prefix[i]=k
-        # prefix[i] = prefix[j]-k we calculate how many times each prefix sum has occured 
-
+class Solution:
+    def subarraySum(self, nums: List[int], k: int) -> int:
         n = len(nums)
-        ans = 0
-        prefix = 0
-        for num in nums:
-            prefix += num
+
+        prefix = 0 
+        d = {0:1}
+        ans = 0 
+        for i in nums:
+            prefix += i 
 
             needed = prefix-k
 
-            if needed in freq:
-                ans += freq[needed]
+            if needed in d:
+                ans+= d[needed]
             
-            if prefix in freq:
-                freq[prefix]+=1
+            if prefix in d:
+                d[prefix]+=1
             else:
-                freq[prefix]=1
+                d[prefix]=1
+        
         return ans
-            
