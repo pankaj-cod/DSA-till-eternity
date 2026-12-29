@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2121-intervals-between-identical-elements](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2121-intervals-between-identical-elements) |
 | [2187-minimum-time-to-complete-trips](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2187-minimum-time-to-complete-trips) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2404-most-frequent-even-element) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0692-top-k-frequent-words) |
 | [0997-find-the-town-judge](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0997-find-the-town-judge) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2121-intervals-between-identical-elements](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2121-intervals-between-identical-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2404-most-frequent-even-element](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2404-most-frequent-even-element) |
 | [2615-sum-of-distances](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2615-sum-of-distances) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/0560-subarray-sum-equals-k) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [2121-intervals-between-identical-elements](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2121-intervals-between-identical-elements) |
 | [2615-sum-of-distances](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/2615-sum-of-distances) |
 | [3364-minimum-positive-sum-subarray](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/pankaj-cod/DSA-till-eternity/tree/master/3903-smallest-stable-index-i) |
